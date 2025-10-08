@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/Clarity/Css/style.css">
+    <link href="/Clarity/Assets/images/Logo(ForNav).png" rel="icon">
+</head>
+<body>
+      <header>
+  <nav>
+    <div class="logo-img">
+        <img src="/Clarity/Assets/images/Logo(ForNav).png" alt="Clarity Logo" style="height:30px; margin-top: 10px;" >
+    </div>
+    <div class="logo">Clarity</div>
+  
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a style="color: aquamarine;" href="#">Chat</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <section class="chat-container">
+    <div id="chat-box"></div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your message..." autofocus>
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </section>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>

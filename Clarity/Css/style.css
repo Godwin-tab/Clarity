@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(#35e8ee,#fdf8f8);
+  color: #333;
+  line-height: 1.6;
+}
+
+
+nav {
+  background: #2C7A7B; 
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid #1ABC9C;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-left: 250px;
+}
+
+.logo-img img {
+  height: 40px;
+  margin-left: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover {
+  background: #1ABC9C;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: radial-gradient(#35e8ee,#fdf8f8);
+  color: #1A1A1A;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #1ABC9C;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #179A8F;
+}
+
+
+.chat-container {
+  max-width: 600px;
+  margin: 50px auto;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+#chat-box {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #F1FAF9;
+}
+
+#chat-box div {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+#chat-box div.user {
+  background: #1ABC9C;
+  color: white;
+  margin-left: auto;
+  text-align: right;
+}
+
+#chat-box div.bot {
+  background: #E0F2F1;
+  color: #333;
+  margin-right: auto;
+  text-align: left;
+}
+
+.chat-input {
+  display: flex;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px 0 0 10px;
+}
+
+.chat-input button {
+  padding: 12px 20px;
+  background: #1ABC9C;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 10px 10px 0;
+  transition: background 0.3s;
+}
+
+.chat-input button:hover {
+  background: #179A8F;
+}
+
+
+.about {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #E0F2F1;
+  border-radius: 15px;
+}
+
+.about h2 {
+  color: #1ABC9C;
+  margin-bottom: 15px;
+}
+
+.about ul {
+  margin-top: 10px;
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.faq {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #E0F7FA;
+  border-radius: 15px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #F1FAF9;
+  border-radius: 10px;
+}
+
+.faq-item h3 {
+  color: #1ABC9C;
+  margin-bottom: 5px;
+}
+
+.contact {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #E0F2F1;
+  border-radius: 15px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.contact button {
+  padding: 12px;
+  background: #1ABC9C;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.contact button:hover {
+  background: #179A8F;
+}
+
+
+.hero video {
+  width: 600px;   
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .hero video {
+    height: auto;
+  }
+.nav-links{
+  display:inline;
+}
+}
+
+@media (max-width: 1024px) {
+  .logo {
+    font-size: 18px;
+    margin-left: 30px;
+  }
+  .hero video{
+    width: 50%;
+  }
+}
+
+.footer {
+  background-color: #1e2a2f;
+  color: #e0f2f1; 
+  text-align: center;
+  padding: 30px 20px;
+  
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.footer-logo-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.footer-contact a {
+  color: #a7ffeb;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: #ffffff;
+}
+
+.footer-socials {
+  margin: 15px 0;
+  font-size: 0.9rem;
+}
+
+.footer-socials a {
+  color: #a7ffeb;
+  margin: 0 8px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #ffffff;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
